@@ -6,11 +6,21 @@ Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
 <img src="docs/screenshots/cup.png" width="256" height="192" alt="Game, set and match: the winner and the cup"> <img src="docs/screenshots/rally.png" width="256" height="192" alt="A rally on the grass court"> <img src="docs/screenshots/serve.png" width="256" height="192" alt="A serve">
 
-You need the original game as `MATCHPOI.TAP`. The program reads its pictures, texts and numbers from that file, and has none of them itself. You must own the original or be allowed to use it.
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Match Point Enhancer](https://spun.nextbestnetwork.com/catalogue/5psrf9). On a Next with SPUN:
+
+```
+.spun get 5psrf9
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/5psrf9/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/match_point](https://www.stalepixels.com/dev/spooge/match_point/).
+
+You need the original game as `MATCHPOI.TAP`. The program reads its pictures, texts and numbers from that file, and has none of them itself. If it is not in the folder of `MatchPoint.nex`, the program downloads it once, over WiFi. It never writes over a file that is on the card.
 
 ## Play
 
-Put `MatchPoint.nex` in a folder on the SD card and start it from the NextZXOS Browser. If `MATCHPOI.TAP` is not in the same folder, the program downloads it once, over WiFi.
+Open `MatchPoint.nex` in the NextZXOS Browser.
 
 The menu has four lists: the round, who plays, how many sets, and the controls. SPACE goes to the next list, 0 to the next line, and ENTER starts. Then type a name for each player, or press ENTER for the names of the game.
 

@@ -1,0 +1,10 @@
+load.c
+text.c
+menu.c
+board.c
+after.c
+../../lib/gitinit2gameshit/src/dma/sp_dma_copy.c
+../../lib/gitinit2gameshit/src/dma/sp_dma_fill.c
+../../lib/gitinit2gameshit/src/palette/sp_pal_9bit_save.c
+../../lib/gitinit2gameshit/src/palette/sp_pal_9bit_set.c
+../../lib/gitinit2gameshit/src/palette/sp_rgb333_to_9bit.c
